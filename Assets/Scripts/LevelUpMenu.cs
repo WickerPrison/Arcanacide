@@ -201,7 +201,7 @@ public class LevelUpMenu : MonoBehaviour
 
     void UpdateText()
     {
-        currentMoney.text = "Current Money: " + playerData.money.ToString();
+        currentMoney.text = "Tax Credits: " + playerData.money.ToString();
         RequiredMoney();
         requiredMoneyText.text = "Level Up Cost: " + requiredMoney.ToString();
         strengthAmount.text = playerData.strength.ToString();
