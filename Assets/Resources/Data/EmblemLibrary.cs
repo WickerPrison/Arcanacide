@@ -107,7 +107,7 @@ public class EmblemLibrary : ScriptableObject
         "Dodging does not use as much Stamina", 0.8f);
 
     [System.NonSerialized] public Patch payRaise = new Patch("Pay Raise",
-        "Earn more money each time you kill an enemy", 1.25f);
+        "Earn more Tax Credits each time you kill an enemy", 1.25f);
 
     [System.NonSerialized] public Patch shellCompany = new Patch("Shell Company",
         "Increase the Stamina cost of Dodging, but decrease the Mana cost of Blocking", (dodge: 1.2f, block:0.5f));
@@ -140,7 +140,7 @@ public class EmblemLibrary : ScriptableObject
     "Deal Arcane damage to nearby enemies whenever you use your Refund Stone");
 
     [System.NonSerialized] public Patch standardDeduction = new Patch("Standard Deduction",
-    "When you die you do not leave behind a Remnant and you retain half of your current money");
+    "When you die you do not leave behind a Remnant and you retain half of your current Tax Credits");
 
     [System.NonSerialized] public Patch arcanePreservation = new Patch("Arcane Preservation",
     "If you are reduced to 0 health, lose Mana instead of dying");
