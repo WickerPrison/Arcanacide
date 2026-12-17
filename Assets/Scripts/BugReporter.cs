@@ -119,7 +119,7 @@ public class BugReporter : MonoBehaviour
     void FillOutError()
     {
         message.color = errorColor;
-        message.text = "Please Filll Out All Required Fields";
+        message.text = "Please Fill Out All Required Fields";
     }
 
     IEnumerator CreateIssue(string title, string description, string email = null)

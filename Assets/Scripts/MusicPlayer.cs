@@ -6,6 +6,7 @@ using UnityEngine;
 
 public enum Music
 {
+    // PEACEFUL is unused (old track) but kept to preserve the serialized numeric values used in scenes/prefabs.
     NONE, MAINTITLES, MAINMENU, PEACEFUL, LEVEL1, ELECTRICBOSS, ICEBOSS, LEVEL2, LEVEL3, LEVEL4
 }
 
@@ -37,7 +38,6 @@ public class MusicPlayer : MonoBehaviour
         playlistDict = new Dictionary<Music, EventReference>()
         {
             {Music.MAINTITLES, fmodEvents[0]},
-            {Music.PEACEFUL, fmodEvents[1]},
             {Music.LEVEL1, fmodEvents[2]},
             {Music.ELECTRICBOSS, fmodEvents[3]},
             {Music.ICEBOSS, fmodEvents[4]},
@@ -54,7 +54,6 @@ public class MusicPlayer : MonoBehaviour
             {Music.LEVEL3, "LEVEL 3 MUSICSTATE" },
             {Music.LEVEL4, "LEVEL 4 MUSICSTATE" },
             { Music.MAINTITLES, "MAIN TITLES MUSICSTATE" },
-            {Music.PEACEFUL, "peacful" },
             {Music.MAINMENU, "MAIN MENU MUSICSTATE" }
         };
 
