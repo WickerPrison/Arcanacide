@@ -164,7 +164,7 @@ public class BugReporter : MonoBehaviour
                 else
                 {
                     message.color = errorColor;
-                    message.text = "An unknown error has occured";
+                    message.text = "An unknown error has occurred";
                 }
             }
         }
